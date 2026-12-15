@@ -43,7 +43,7 @@ jobs:
           git grep -l -z -F -e '{APP-NAME}' -e '{TEAM-NAME}' -e '{APP HELM REPOSITORY}' -- . ':!.circleci' \
             | xargs -0 -r sed -i \
                 -e 's/{APP-NAME}/sample-app/g' \
-                -e 's/{TEAM-NAME}/honeybadger/g' \
+                -e 's/{TEAM-NAME}/octopus/g' \
                 -e 's#{APP HELM REPOSITORY}#https://charts.example.com#g'
           mv 'helm/{APP-NAME}' 'helm/sample-app'
     - architect/determine-catalog-name:
